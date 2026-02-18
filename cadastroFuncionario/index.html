@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />´
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css" />
+    <title>Sistema RH</title>
+  </head>
+  <body>
+    <div class="geral">
+      <h1>Sistema de Funcionários</h1>
+
+      <h2>Cadastrar Funcionário</h2>
+
+      <div class="cadastro">
+
+            <input type="text" id="nome" placeholder="Nome" /><br /><br />
+            <input type="number" id="idade" placeholder="Idade" /><br /><br />
+            <input type="number" id="salario" placeholder="Salário" /><br /><br />
+
+            <select class="select" id="area">
+            <option value="frontend">Frontend</option>
+            <option value="backend">Backend</option></select
+            ><br /><br />
+            
+            <div class="check">
+                <label class="label-ativo">
+                <span>Ativo</span> 
+                <input class="active" type="checkbox" id="ativo" /> 
+                 
+            </div>
+
+
+            <button class="cadastrar" onclick="cadastrarFuncionario()">Cadastrar</button>
+
+            <div class="btn">
+
+                <button onclick="listarTodos()">Listar Todos</button>
+                <button onclick="listarAtivos()">Listar Ativos</button>
+                
+            </div>
+
+      </div>
+
+      
+
+    </div>
+    <pre class="resultado" id="resultado"></pre>
+
+    <script src="script.js"></script>
+  </body>
+</html>
